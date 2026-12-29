@@ -1,0 +1,14 @@
+# When Pauli error detection needs backward evolution
+
+**Two sets of commuting Pauli terms can have the same size and binary rank but require different amounts of time reversal.** Test a zero Hamiltonian against operator norm at least ε. Durations are prescribed before a run, with classical randomization allowed. Each evolution is unconditional.
+
+Read README.md for the physical question and resource costs.
+For the theorem and its assumptions use science/model.md (The test, the clocks and the two families).
+For derivations use science/proof.md (Return measurements and a signed-duration obstruction).
+For the learning sequence use learning/README.md, M01 through M30.
+For attribution use references/RELATED_WORK.md and references/sources.json.
+Run python3 verification/check.py with Python 3.10 or later with NumPy and SciPy.
+
+At n=64 a marked phase of 3.1 radians gives Bell rejection about 0.0615. The packet mass in the promise interval exceeds 0.99. The script also checks both translation identities on finite grids. The continuous-time bound uses the analytical norm estimates.
+
+Reproduction instructions — verification/README.md

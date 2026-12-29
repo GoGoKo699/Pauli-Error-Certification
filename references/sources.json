@@ -1,0 +1,38 @@
+[
+  {
+    "authors": "Mark M. Wilde",
+    "title": "From Classical to Quantum Shannon Theory",
+    "url": "https://arxiv.org/abs/1106.1445v8",
+    "sections": "§§5.2–5.4, 9.1–9.3 and 9.5"
+  },
+  {
+    "authors": "arXiv:2610.04996",
+    "title": "The power of time reversal in Hamiltonian property testing",
+    "url": "https://arxiv.org/abs/2610.04996",
+    "role": "Phase uncertainty and a Fourier approach already separate endpoint models. The moving weight here accounts for a specified amount of negative duration."
+  },
+  {
+    "authors": "F. Escudero Gutiérrez, J. Lee and S. Zur",
+    "title": "Hamiltonian locality testing and certification do not achieve the Heisenberg limit",
+    "url": "https://arxiv.org/abs/2610.03205",
+    "role": "Forward testing motivates separating access models. Here certification uses the operator norm in two prescribed commuting spans."
+  },
+  {
+    "authors": "Y. Cao et al.",
+    "title": "When Randomness Hides Quantum Simulation Errors",
+    "url": "https://arxiv.org/abs/2611.32497",
+    "role": "Typical and worst-case simulation errors can differ. The test uses a worst-case promise against zero."
+  },
+  {
+    "authors": "G. Brassard et al.",
+    "title": "Quantum Amplitude Amplification and Estimation",
+    "url": "https://arxiv.org/abs/quant-ph/0005055",
+    "role": "The two-reflection amplification procedure supplies the upper bound."
+  },
+  {
+    "authors": "R. King et al.",
+    "title": "Triply efficient shadow tomography",
+    "url": "https://arxiv.org/abs/2404.19211",
+    "role": "The common spectral ratio is related to the commutation index. The lower bound uses phase concentration beyond this scalar ratio."
+  }
+]
